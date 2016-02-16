@@ -4,12 +4,12 @@
 **How does it work?**
  * Both hosts and guests sign up using their existing Facebook or Google account, then fill out a simple profile with their email address, first name, and phone number. 
 
-Hosts click on the "I CAN HOST" button, and register using their zip code, number of spaces, and a brief message about the nature of the accommodations you have to offer. They then wait for potential guests to contact them to request hosting.
+ * Hosts click on the "I CAN HOST" button, and register using their zip code, number of spaces, and a brief message about the nature of the accommodations you have to offer. They then wait for potential guests to contact them to request hosting.
 
-Guests click on "FIND A HOST" and specify the zip code they are traveling to, along with the dates and total number of spaces requested. They will then be shown a list of potential hosts sorted by distance, and can choose to contact any of the hosts listed to request hosting.
+ * Guests click on "FIND A HOST" and specify the zip code they are traveling to, along with the dates and total number of spaces requested. They will then be shown a list of potential hosts sorted by distance, and can choose to contact any of the hosts listed to request hosting.
 
-I contacted a host, what next?
-You can either wait for the host to respond to your request, or contact a different host to request hosting from multiple sources. If you're not in a hurry, please don't contact too many hosts until you're sure the ones you've contacted aren't going to respond.
+**I contacted a host, what next?**
+ * You can either wait for the host to respond to your request, or contact a different host to request hosting from multiple sources. If you're not in a hurry, please don't contact too many hosts until you're sure the ones you've contacted aren't going to respond.
 
 **How many volunteers can I host?**
  * That's up to you! Your host profile will stay listed for as long as you like and, unless you specify days you don't want to be contacted, you'll always be listed as a potential host in your area. Whether you accept a given request or not is entirely up to you, as BernieBNB just helps guest volunteers find you.
