@@ -1,5 +1,5 @@
-What is BernieBNB?
-BernieBNB is a homesharing service for the grassroots wing of Bernie Sanders' election campaign, helping out-of-state volunteers find free lodging while canvassing out-of-state.
+**What is BernieBNB?**
+ * BernieBNB is a homesharing service for the grassroots wing of Bernie Sanders' election campaign, helping out-of-state volunteers find free lodging while canvassing out-of-state.
 
 How does it work?
 Both hosts and guests sign up using their existing Facebook or Google account, then fill out a simple profile with their email address, first name, and phone number. 
