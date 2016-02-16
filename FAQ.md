@@ -27,11 +27,13 @@ As a volunteer, how can I stop receiving update emails?
 **What is your privacy policy?**
  * \<insert privacy policy or link\>
 
-How can I report a bug or request a feature?
-Please report bugs and request features using GitHub at https://github.com/SandersForPresident/BernieBNB using the "Issues" tab.
+**How can I report a bug or request a feature?**
+ * Please report bugs and request features using GitHub at https://github.com/SandersForPresident/BernieBNB using the "Issues" tab.
 
-How can I get involved?
-BernieBNB has a channel (#bernie-bnb) on the Coders For Sanders slack, but we also have a slack of our own (http://berniebnb.slack.com/) where we do most of our organizing. If you want to join our team, you can email us at berniebnbinfo@gmail.com to request an invite. Thanks for your interest!
+**How can I get involved?**
+ * BernieBNB has a channel (#bernie-bnb) on the Coders For Sanders slack, but we also have a slack of our own (http://berniebnb.slack.com/) where we do most of our organizing. If you want to join our team, you can email us at berniebnbinfo@gmail.com to request an invite. Thanks for your interest!
 	
-Is BernieBNB open source?
-Yes! BernieBNB is licenced under the GPL 3+ open source licence. The source is available on GitHub at https://github.com/SandersForPresident/BernieBNB
+**Is BernieBNB open source?**
+ * Yes! BernieBNB is licenced under the GPL 3+ open source license. The source is available on GitHub at https://github.com/SandersForPresident/BernieBNB
+
+EOF
