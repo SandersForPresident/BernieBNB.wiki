@@ -1,8 +1,8 @@
 **What is BernieBNB?**
  * BernieBNB is a homesharing service for the grassroots wing of Bernie Sanders' election campaign, helping out-of-state volunteers find free lodging while canvassing out-of-state.
 
-How does it work?
-Both hosts and guests sign up using their existing Facebook or Google account, then fill out a simple profile with their email address, first name, and phone number. 
+**How does it work?**
+ * Both hosts and guests sign up using their existing Facebook or Google account, then fill out a simple profile with their email address, first name, and phone number. 
 
 Hosts click on the "I CAN HOST" button, and register using their zip code, number of spaces, and a brief message about the nature of the accommodations you have to offer. They then wait for potential guests to contact them to request hosting.
 
