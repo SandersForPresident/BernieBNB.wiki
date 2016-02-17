@@ -36,6 +36,6 @@
  * BernieBNB has a channel (#bernie-bnb) on the Coders For Sanders slack, but we also have a slack of our own (http://berniebnb.slack.com/) where we do most of our organizing. If you want to join our team, you can email us at berniebnbinfo@gmail.com to request an invite. Thanks for your interest!
 	
 **Is BernieBNB open source?**
- * Yes! BernieBNB is licenced under the GPL 3+ open source license. The source is available on GitHub at https://github.com/SandersForPresident/BernieBNB
+ * Yes! BernieBNB is licenced under the GNU Affero GPL 3+ open source license. The source is available on GitHub at https://github.com/SandersForPresident/BernieBNB
 
 EOF
